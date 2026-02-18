@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://albanynytrees.com/sitemap.xml
